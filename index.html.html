@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina Especializada Toyota</title>
+    <style>
+        /* Estilos e Cores (Baseados no seu Logo) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #111; /* Preto */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 6px solid #C8102E; /* Vermelho estilo Toyota */
+        }
+        header img {
+            max-height: 80px;
+            margin-bottom: 10px;
+        }
+        .hero {
+            background-color: #fff;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            color: #111;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+        }
+        .hero h1 span {
+            color: #C8102E; /* Destaque em Vermelho */
+        }
+        .hero p {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #C8102E;
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #990000;
+        }
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px 0;
+            color: #111;
+            font-size: 2em;
+        }
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 0 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background: white;
+            border-top: 4px solid #111;
+            padding: 30px;
+            margin: 15px;
+            width: 28%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            border-radius: 0 0 5px 5px;
+        }
+        .service-card h3 {
+            color: #C8102E;
+        }
+        .contact {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 50px;
+        }
+        footer {
+            background-color: #000;
+            color: #888;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+        /* Responsividade para Celulares */
+        @media (max-width: 768px) {
+            .service-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo da Oficina"> 
+    </header>
+
+    <section class="hero">
+        <h1>Especialistas na sua <span>Toyota</span></h1>
+        <p>Manutenção preventiva, diagnóstico preciso e reparos com a qualidade que o seu veículo exige.</p>
+        <a href="https://wa.me/55SEUNUMERO" target="_blank" class="btn">Agende via WhatsApp</a>
+    </section>
+
+    <h2 class="section-title">Nossos Serviços</h2>
+    <section class="services">
+        <div class="service-card">
+            <h3>Revisão Preventiva</h3>
+            <p>Siga o manual do fabricante com precisão. Troca de óleo, filtros e inspeção completa para garantir a durabilidade do seu carro.</p>
+        </div>
+        <div class="service-card">
+            <h3>Diagnóstico Computadorizado</h3>
+            <p>Scanners de última geração específicos para a linha Toyota, identificando falhas de forma rápida e precisa.</p>
+        </div>
+        <div class="service-card">
+            <h3>Suspensão e Freios</h3>
+            <p>Garantimos a sua segurança com peças de alta qualidade e mão de obra especializada para sistemas de freios e suspensão.</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Visite Nossa Oficina</h2>
+        <p>Endereço: Rua da Sua Oficina, 123 - Seu Bairro, Sua Cidade</p>
+        <p>Telefone: (XX) XXXX-XXXX</p>
+        <br>
+        <a href="https://wa.me/55SEUNUMERO" target="_blank" class="btn">Fale com um Mecânico</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Oficina Especializada Toyota. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
